@@ -1,19 +1,24 @@
-# TypeScript Educational Project
+# Proyecto Educativo TypeScript
 
-This project demonstrates:
-- TypeScript types and interfaces
-- Object-Oriented Programming
-- Stress testing simulation
-- Volume testing simulation
+Este proyecto demuestra:
 
-## Install
+- Tipos básicos de TypeScript
+- Programación Orientada a Objetos
+- Tests unitarios con Jest
+- Integración continua con GitHub Actions
+
+## Instalar dependencias
 
 npm install
 
-## Build
+## Compilar
 
 npx tsc
 
-## Run
+## Ejecutar
 
 node dist/index.js
+
+## Tests
+
+npm test

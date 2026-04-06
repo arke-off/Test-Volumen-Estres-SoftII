@@ -1,12 +1,17 @@
 {
-  "name": "typescript-testing-project",
+  "name": "proyecto-typescript-educativo",
   "version": "1.0.0",
+  "description": "Proyecto educativo con TypeScript, POO, tests unitarios y CI",
   "scripts": {
     "build": "tsc",
-    "start": "node dist/index.js"
+    "start": "node dist/index.js",
+    "test": "jest"
   },
   "devDependencies": {
     "typescript": "^5.0.0",
-    "@types/node": "^20.0.0"
+    "@types/node": "^20.0.0",
+    "jest": "^29.0.0",
+    "ts-jest": "^29.0.0",
+    "@types/jest": "^29.0.0"
   }
 }

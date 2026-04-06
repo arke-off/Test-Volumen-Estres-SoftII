@@ -1,13 +1,14 @@
-import { UserService } from "./models/UserService";
-import { StressTest } from "./testing/StressTest";
-import { VolumeTest } from "./testing/VolumeTest";
+import { sumar } from "./tipos/TiposBasicos";
+import { Persona, Estudiante } from "./modelos/Persona";
+import { CalculadoraServicio } from "./servicios/CalculadoraServicio";
 
-const service = new UserService();
+console.log("Resultado suma:", sumar(5,3));
 
-console.log("---- VOLUME TEST ----");
-VolumeTest.run(service, 10000);
+const persona = new Persona("Carlos",30);
+console.log(persona.presentarse());
 
-console.log("---- STRESS TEST ----");
-StressTest.run(service, 50000);
+const estudiante = new Estudiante("Ana",22,"Ingeniería");
+console.log(estudiante.presentarse());
 
-console.log("Total users created:", service.getAllUsers().length);
+const calc = new CalculadoraServicio();
+console.log("Multiplicación:", calc.multiplicar(4,5));
